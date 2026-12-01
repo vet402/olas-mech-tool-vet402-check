@@ -1,0 +1,18 @@
+name: vet402_check
+author: vet402
+version: 0.1.0
+type: custom
+description: 'Calls vet402''s free public check API for an x402 URL and returns ALLOW,
+  WARN, or BLOCK plus optional delivery record links. Intended for buyer agents to
+  measure a resource before paying an external x402 endpoint.
+
+  '
+license: Apache-2.0
+aea_version: '>=1.0.0, <2.0.0'
+fingerprint:
+  __init__.py: bafybeiemxxi7rw5pfzcncfsgjzy3dknsulmz7aglq252nipjdaykwqgo3m
+  vet402_check.py: bafybeie2juxrbje67yupsac2pzc4ummq5ry3ojdw3mqwpfcb3cpdv6dkou
+fingerprint_ignore_patterns: []
+entry_point: vet402_check.py
+callable: run
+dependencies: {}
